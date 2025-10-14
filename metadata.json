@@ -1,0 +1,5 @@
+{
+  "name": "Saru's Cookbook",
+  "description": "An interactive cookbook that uses the Gemini API to generate creative variations of your favorite recipes. Discover new flavors and cooking styles with the power of AI.",
+  "requestFramePermissions": []
+}
